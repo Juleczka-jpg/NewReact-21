@@ -1,0 +1,16 @@
+.button {
+    background-color: blue;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100px;
+}
+    .button:hover {
+        background-color: white;
+        color: blue;
+        outline: 2px solid blue;
+    }
